@@ -44,16 +44,16 @@
                 "Welcome to the Bandit Bros blog! This is where we will share <strong>updates</strong>, announcements, and behind-the-scenes looks at what we are building.",
                 "Keep an eye on this space for news about Text Bob, Roblox Archives, and everything else we have cooking!"
             ]
-        }
+        },
         {
             "id": "text-bob-steam-page",
             "title": "Text Bob has a Steam Page!",
             "date": "2026-12-24",
             "summary": "Wishlist Text Bob on Steam!",
-            "image": "images/BanditBrosPhaseWithText2.jpg",
+            "image": "images/textbobmaincapsule.png",
             "content": [
-                "This is a very exciting day... Text Bob has a Steam Page",
-                "And make sure to wishlist the game, it supports me and it's free!"
+                "This is a very exciting day... Text Bob has a Steam page!",
+                "Make sure to <a href='https://store.steampowered.com/app/4858360/Text_Bob/'>wishlist the game</a>. It's free and it really supports me!"
             ]
         }
     ]
