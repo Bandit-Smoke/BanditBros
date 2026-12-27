@@ -445,5 +445,5 @@ footer               { animation-delay: 0.60s; }
 }
 
 body.darkmode .navbar a.nav-link {
-    --glow: 170, 135, 255; /* a bit brighter for dark backgrounds */
+    --glow: 255, 0, 0; /* a bit brighter for dark backgrounds */
 }
