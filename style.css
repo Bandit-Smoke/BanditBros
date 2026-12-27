@@ -416,4 +416,34 @@ footer               { animation-delay: 0.60s; }
     *, ::view-transition-old(root), ::view-transition-new(root) {
         animation: none !important;
     }
+}.navbar a.nav-link {
+    --glow: 138, 92, 255; /* glow color as R, G, B */
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 6px 14px;
+    border-radius: 999px;
+}
+
+/* Reserves room for the bold text so links don't shift between pages */
+.navbar a.nav-link::after {
+    content: attr(data-text);
+    height: 0;
+    overflow: hidden;
+    visibility: hidden;
+    font-weight: 700;
+}
+
+.navbar a.nav-link.active {
+    font-weight: 700;
+    background-color: rgba(var(--glow), 0.14);
+    box-shadow:
+        0 0 0 1px rgba(var(--glow), 0.45),  /* crisp edge */
+        0 0 12px rgba(var(--glow), 0.55),   /* inner glow */
+        0 0 28px rgba(var(--glow), 0.3);    /* soft outer halo */
+    text-shadow: 0 0 8px rgba(var(--glow), 0.6);
+}
+
+body.darkmode .navbar a.nav-link {
+    --glow: 170, 135, 255; /* a bit brighter for dark backgrounds */
 }
