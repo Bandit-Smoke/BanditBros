@@ -417,7 +417,7 @@ footer               { animation-delay: 0.60s; }
         animation: none !important;
     }
 }.navbar a.nav-link {
-    --glow: 138, 92, 255; /* glow color as R, G, B */
+    --glow: 255, 0, 0; /* glow color as R, G, B */
     display: inline-flex;
     flex-direction: column;
     align-items: center;
