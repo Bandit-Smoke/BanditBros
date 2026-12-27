@@ -417,12 +417,10 @@ footer               { animation-delay: 0.60s; }
         animation: none !important;
     }
 }.navbar a.nav-link {
-    --glow: 255, 0, 0; /* glow color as R, G, B */
-    display: inline-flex;
+    display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 6px 14px;
-    border-radius: 999px;
+    justify-content: center; /* keeps the text vertically centered */
 }
 
 /* Reserves room for the bold text so links don't shift between pages */
@@ -436,14 +434,8 @@ footer               { animation-delay: 0.60s; }
 
 .navbar a.nav-link.active {
     font-weight: 700;
-    background-color: rgba(var(--glow), 0.14);
-    box-shadow:
-        0 0 0 1px rgba(var(--glow), 0.45),  /* crisp edge */
-        0 0 12px rgba(var(--glow), 0.55),   /* inner glow */
-        0 0 28px rgba(var(--glow), 0.3);    /* soft outer halo */
-    text-shadow: 0 0 8px rgba(var(--glow), 0.6);
-}
-
-body.darkmode .navbar a.nav-link {
-    --glow: 255, 0, 0; /* a bit brighter for dark backgrounds */
+    text-shadow:
+        0 0 4px rgba(255, 0, 0, 0.9),
+        0 0 10px rgba(255, 0, 0, 0.8),
+        0 0 20px rgba(255, 0, 0, 0.6);
 }
