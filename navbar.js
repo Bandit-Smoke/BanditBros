@@ -23,7 +23,20 @@
 
     const placeholder = document.getElementById("navbar-placeholder");
     if (placeholder) placeholder.outerHTML = navbarHTML;
+        // ---- CURRENT PAGE HIGHLIGHT ----
+    // "" (site root), "index" and "index.html" all count as the home page
+    const pageName = (path) => path.split("/").pop().replace(/\.html$/, "") || "index";
+    const currentPage = pageName(location.pathname);
 
+    document.querySelectorAll(".navbar a:not(.logo-link)").forEach((link) => {
+        link.classList.add("nav-link");
+        link.dataset.text = link.textContent;
+
+        if (pageName(link.getAttribute("href")) === currentPage) {
+            link.classList.add("active");
+            link.setAttribute("aria-current", "page");
+        }
+    });
     // ---- THEME TOGGLE ----
     // Minimal version. If your old navbar.js had its own dark mode logic,
     // paste that here instead.
